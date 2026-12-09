@@ -3,17 +3,25 @@
 A responsive Instagram-inspired social media web application built with React.js. The project recreates the core Instagram experience with authentication, stories, posts, search, comments, and user profiles.
 
 ## Preview
-##Login Page
+## Login Page
 ![Instagram Clone LoginPage](./Screenshots/login.png)
 
-##Home Page
+## Home Page
 ![Instagram Clone HomePage](./Screenshots/home.png)
 
-##Profile Page
+## Profile Page
 ![Instagram Clone PostPage](./Screenshots/profile.png)
 
-##Post Page
+## Post Page
 ![Instagram Clone PostPage](./Screenshots/Post.png)
+
+# System Architecture
+
+The diagram below illustrates how users interact with the React frontend, how different application modules work together, and how the application communicates with external REST APIs to retrieve data.
+
+<p align="center">
+  <img src="./docs/project-architecture.png" alt="Instagram Clone System Architecture" width="850">
+</p>
 
 ## Features
 
@@ -43,9 +51,4 @@ A component-based React application demonstrating REST API integration, authenti
 Install the dependecies : npm install
 Start the development server:  npm run dev
 
-## Getting Started
 
-Clone the repository:
-
-```bash
-git clone https://github.com/Lasya0413/Frontend-Project-.git
