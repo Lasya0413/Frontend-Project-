@@ -20,7 +20,7 @@ A responsive Instagram-inspired social media web application built with React.js
 The diagram below illustrates how users interact with the React frontend, how different application modules work together, and how the application communicates with external REST APIs to retrieve data.
 
 <p align="center">
-  <img src="./docs/project-architecture.png" alt="Instagram Clone System Architecture" width="850">
+  <img src="./Screenshots/project-architecture.png" alt="Instagram Clone System Architecture" width="850">
 </p>
 
 ## Features
